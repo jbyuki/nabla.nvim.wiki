@@ -1,7 +1,3 @@
-# Nabla.nvim : Design document
-
-## Purpose
-
 nabla.nvim is a Neovim plugin which generates ASCII art representation of scientific formulas.
 
 ## Syntax
