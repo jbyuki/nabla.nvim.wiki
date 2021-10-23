@@ -14,4 +14,4 @@ Add the new notation
 2. Go at the very bottom
 3. Here you can see how the symbols are registered. Append your new notation at the end.
 4. Save the file. ntangle.nvim will automatically generate the lua files.
-5. Make sure the new notation is present in [lua/nabla/ascii.lua].
+5. Make sure the new notation is present in [lua/nabla/ascii.lua](https://github.com/jbyuki/nabla.nvim/blob/master/lua/nabla/ascii.lua).
